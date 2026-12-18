@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 712 36 76">
+<style>
+.st{fill:#2a2a2a;fill-opacity:0;stroke:#4a4a4a;stroke-width:1.1;stroke-dasharray:1 1;stroke-dashoffset:1;animation:dr .8s cubic-bezier(.65,0,.35,1) .1s forwards,fi .35s ease .8s forwards}
+.dt{transform-box:fill-box;transform-origin:50% 100%;animation:fa 1s linear 1s both}
+.ob{transform-origin:61.43px 729.63px;opacity:0;animation:in .3s ease 2s forwards,sp 1.1s linear 2s infinite}
+@keyframes dr{to{stroke-dashoffset:0}}
+@keyframes fi{to{fill-opacity:1;stroke:#2a2a2a}}
+@keyframes fa{0%{transform:translateY(-650%);opacity:0;animation-timing-function:cubic-bezier(.55,0,1,.45)}8%{opacity:1}40%{transform:translateY(45%) scale(1.22,.78);animation-timing-function:cubic-bezier(0,.55,.45,1)}64%{transform:translateY(-95%) scale(.96,1.05);animation-timing-function:cubic-bezier(.55,0,1,.45)}82%{transform:translateY(10%) scale(1.06,.94)}100%{transform:none;opacity:1}}
+@keyframes in{to{opacity:1}}
+@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<defs><linearGradient id="cm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5d400" stop-opacity="0"/><stop offset="1" stop-color="#f5d400"/></linearGradient></defs>
+<path class="st" pathLength="1" stroke-linejoin="round" d="M 68.597656 742.386719 L 63.945312 775.476562 C 63.320312 779.929688 59.503906 783.148438 55.132812 783.148438 C 54.722656 783.148438 54.300781 783.121094 53.882812 783.0625 C 49.4375 782.4375 46.222656 778.636719 46.207031 774.277344 C 46.207031 773.855469 46.234375 773.425781 46.296875 772.996094 L 47.328125 765.664062 C 48.777344 765.914062 49.734375 767.097656 49.804688 767.167969 C 49.804688 767.171875 49.808594 767.171875 49.808594 767.171875 C 50.769531 768.210938 52.097656 768.917969 53.617188 769.074219 C 56.949219 769.421875 59.933594 767.003906 60.277344 763.671875 C 60.625 760.34375 58.207031 757.363281 54.878906 757.015625 C 53.757812 756.898438 52.679688 757.09375 51.726562 757.53125 C 51.390625 757.71875 50.042969 758.335938 48.378906 758.175781 L 49.519531 750.0625 C 49.71875 748.65625 50.234375 747.371094 50.988281 746.273438 C 52.613281 743.894531 55.34375 742.386719 58.332031 742.386719 Z"/>
+<g class="dt"><circle fill="#2a2a2a" cx="61.43" cy="729.63" r="8.7"/></g>
+<g class="ob"><circle cx="61.43" cy="729.63" r="12.6" fill="none" stroke="url(#cm)" stroke-width="1.6" stroke-linecap="round" pathLength="100" stroke-dasharray="34 66"/><circle cx="74.03" cy="729.63" r="1.3" fill="#f5d400"/></g>
+</svg>
