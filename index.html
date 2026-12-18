@@ -811,7 +811,7 @@ function route(){
   window.scrollTo({top:0,behavior:'instant'});
  } else {
   const wasDetail=home.hidden; home.hidden=false; detail.hidden=true; document.documentElement.classList.remove('is-detail'); detail.innerHTML=''; if(ro){ro.disconnect();ro=null}
-  document.title='Propuesta diciembre Ingenioso';
+  document.title='Servicios de diciembre · Ingenioso';
   if(pending){const t=$('#'+pending);pending=null;if(t) requestAnimationFrame(()=>t.scrollIntoView({behavior:'instant',block:'start'}))}
   else if(wasDetail) requestAnimationFrame(()=>{window.scrollTo({top:homeY,behavior:'instant'});layoutCF()});
   requestAnimationFrame(reStrings);requestAnimationFrame(reFit);
